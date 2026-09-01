@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a 4th year B.Tech student with applied knowledge in Generative AI, Machine Learning, and Data Anal-<br>ysis.Proven experience building data-driven and AI-powered applications using Python, Java, and SQL.Highly<br>interested in data mining, LLMs, and applied machine learning, with a strong drive to solve real-world prob-<br>lems.
+I'm a B.Tech graduate with applied knowledge in Backend development, Generative AI, Machine Learning, and Data Anal-<br>ysis.Proven experience building data-driven and AI-powered applications using Python, Java, and SQL.Highly<br>interested in data mining, LLMs, and applied machine learning, with a strong drive to solve real-world prob-<br>lems.
 
 
 ## 🌐 Socials:
